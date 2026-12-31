@@ -1,0 +1,8 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+BlenderMCP addon registered
+28:34:00.407  reports          | ERROR Cannot change old file (file saved with @)
+BlenderMCP: port 9876 is already in use; auto-start skipped.
+BlenderMCP addon unregistered
+
+Blender quit

@@ -1,0 +1,2 @@
+-30 7.9s Tmax 0.95 vmax 2.78 fuel 2244 mem 0.7G
+0 19.2s Tmax 0.94 vmax 3.42 fuel 1161 mem 0.7G

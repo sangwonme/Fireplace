@@ -1,0 +1,932 @@
+00:00.703  blend            | Read blend: "C:\Works\Fire\work\scene.blend"
+00:01.735  cycles           | WARNING Driver version is too old
+C:\Works\Fire\scripts\render_fire.py:29: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = D.materials.new("FIREVOL"); m.use_nodes = True; t = m.node_tree; t.nodes.clear(); L = t.links.new
+C:\Works\Fire\scripts\render_fire.py:51: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  rng = np.random.default_rng(5); sm = D.materials.new("SPARK"); sm.use_nodes = True; b = sm.node_tree.nodes["Principled BSDF"]; b.inputs["Base Color"].default_value = (0, 0, 0, 1); b.inputs["Emission Color"].default_value = (1, .24, .03, 1); oi = sm.node_tree.nodes.new("ShaderNodeObjectInfo"); sp = sm.node_tree.nodes.new("ShaderNodeSeparateColor"); sm.node_tree.links.new(oi.outputs["Color"], sp.inputs[0]); mm = sm.node_tree.nodes.new("ShaderNodeMath"); mm.operation = "MULTIPLY"; mm.inputs[1].default_value = 16; sm.node_tree.links.new(sp.outputs[0], mm.inputs[0]); sm.node_tree.links.new(mm.outputs[0], b.inputs["Emission Strength"])
+00:06.985  render           | Saved: 'C:\Works\Fire\work\fire\0001.exr'
+BlenderMCP addon registered
+FIRE 1 2.18s
+00:08.782  render           | Saved: 'C:\Works\Fire\work\fire\0003.exr'
+FIRE 3 1.70s
+00:10.485  render           | Saved: 'C:\Works\Fire\work\fire\0005.exr'
+FIRE 5 1.61s
+00:12.297  render           | Saved: 'C:\Works\Fire\work\fire\0007.exr'
+FIRE 7 1.70s
+00:13.860  render           | Saved: 'C:\Works\Fire\work\fire\0009.exr'
+FIRE 9 1.46s
+00:15.469  render           | Saved: 'C:\Works\Fire\work\fire\0011.exr'
+FIRE 11 1.52s
+00:16.891  render           | Saved: 'C:\Works\Fire\work\fire\0013.exr'
+FIRE 13 1.35s
+00:18.422  render           | Saved: 'C:\Works\Fire\work\fire\0015.exr'
+FIRE 15 1.45s
+00:19.875  render           | Saved: 'C:\Works\Fire\work\fire\0017.exr'
+FIRE 17 1.38s
+00:21.547  render           | Saved: 'C:\Works\Fire\work\fire\0019.exr'
+FIRE 19 1.58s
+00:23.219  render           | Saved: 'C:\Works\Fire\work\fire\0021.exr'
+FIRE 21 1.58s
+00:24.969  render           | Saved: 'C:\Works\Fire\work\fire\0023.exr'
+FIRE 23 1.67s
+00:26.735  render           | Saved: 'C:\Works\Fire\work\fire\0025.exr'
+FIRE 25 1.69s
+00:28.485  render           | Saved: 'C:\Works\Fire\work\fire\0027.exr'
+FIRE 27 1.66s
+00:30.438  render           | Saved: 'C:\Works\Fire\work\fire\0029.exr'
+FIRE 29 1.85s
+00:32.172  render           | Saved: 'C:\Works\Fire\work\fire\0031.exr'
+FIRE 31 1.66s
+00:33.735  render           | Saved: 'C:\Works\Fire\work\fire\0033.exr'
+FIRE 33 1.47s
+00:35.578  render           | Saved: 'C:\Works\Fire\work\fire\0035.exr'
+FIRE 35 1.74s
+00:37.250  render           | Saved: 'C:\Works\Fire\work\fire\0037.exr'
+FIRE 37 1.59s
+00:39.313  render           | Saved: 'C:\Works\Fire\work\fire\0039.exr'
+FIRE 39 1.96s
+00:41.391  render           | Saved: 'C:\Works\Fire\work\fire\0041.exr'
+FIRE 41 1.98s
+00:43.719  render           | Saved: 'C:\Works\Fire\work\fire\0043.exr'
+FIRE 43 2.21s
+00:46.110  render           | Saved: 'C:\Works\Fire\work\fire\0045.exr'
+FIRE 45 2.28s
+00:48.500  render           | Saved: 'C:\Works\Fire\work\fire\0047.exr'
+FIRE 47 2.28s
+00:50.828  render           | Saved: 'C:\Works\Fire\work\fire\0049.exr'
+FIRE 49 2.21s
+00:53.125  render           | Saved: 'C:\Works\Fire\work\fire\0051.exr'
+FIRE 51 2.19s
+00:55.141  render           | Saved: 'C:\Works\Fire\work\fire\0053.exr'
+FIRE 53 1.92s
+00:57.391  render           | Saved: 'C:\Works\Fire\work\fire\0055.exr'
+FIRE 55 2.13s
+00:59.547  render           | Saved: 'C:\Works\Fire\work\fire\0057.exr'
+FIRE 57 2.05s
+01:01.813  render           | Saved: 'C:\Works\Fire\work\fire\0059.exr'
+FIRE 59 2.16s
+01:04.250  render           | Saved: 'C:\Works\Fire\work\fire\0061.exr'
+FIRE 61 2.32s
+01:06.750  render           | Saved: 'C:\Works\Fire\work\fire\0063.exr'
+FIRE 63 2.39s
+01:09.219  render           | Saved: 'C:\Works\Fire\work\fire\0065.exr'
+FIRE 65 2.34s
+01:11.766  render           | Saved: 'C:\Works\Fire\work\fire\0067.exr'
+FIRE 67 2.43s
+01:14.094  render           | Saved: 'C:\Works\Fire\work\fire\0069.exr'
+FIRE 69 2.21s
+01:16.453  render           | Saved: 'C:\Works\Fire\work\fire\0071.exr'
+FIRE 71 2.22s
+01:18.766  render           | Saved: 'C:\Works\Fire\work\fire\0073.exr'
+FIRE 73 2.18s
+01:21.063  render           | Saved: 'C:\Works\Fire\work\fire\0075.exr'
+FIRE 75 2.16s
+01:23.313  render           | Saved: 'C:\Works\Fire\work\fire\0077.exr'
+FIRE 77 2.08s
+01:25.703  render           | Saved: 'C:\Works\Fire\work\fire\0079.exr'
+FIRE 79 2.27s
+01:28.532  render           | Saved: 'C:\Works\Fire\work\fire\0081.exr'
+FIRE 81 2.53s
+01:31.125  render           | Saved: 'C:\Works\Fire\work\fire\0083.exr'
+FIRE 83 2.44s
+01:33.594  render           | Saved: 'C:\Works\Fire\work\fire\0085.exr'
+FIRE 85 2.35s
+01:36.094  render           | Saved: 'C:\Works\Fire\work\fire\0087.exr'
+FIRE 87 2.34s
+01:38.516  render           | Saved: 'C:\Works\Fire\work\fire\0089.exr'
+FIRE 89 2.28s
+01:40.532  render           | Saved: 'C:\Works\Fire\work\fire\0091.exr'
+FIRE 91 1.93s
+01:42.750  render           | Saved: 'C:\Works\Fire\work\fire\0093.exr'
+FIRE 93 2.08s
+01:45.203  render           | Saved: 'C:\Works\Fire\work\fire\0095.exr'
+FIRE 95 2.35s
+01:47.453  render           | Saved: 'C:\Works\Fire\work\fire\0097.exr'
+FIRE 97 2.16s
+01:49.938  render           | Saved: 'C:\Works\Fire\work\fire\0099.exr'
+FIRE 99 2.38s
+01:52.485  render           | Saved: 'C:\Works\Fire\work\fire\0101.exr'
+FIRE 101 2.41s
+01:54.797  render           | Saved: 'C:\Works\Fire\work\fire\0103.exr'
+FIRE 103 2.20s
+01:57.094  render           | Saved: 'C:\Works\Fire\work\fire\0105.exr'
+FIRE 105 2.17s
+01:58.907  render           | Saved: 'C:\Works\Fire\work\fire\0107.exr'
+FIRE 107 1.72s
+02:00.813  render           | Saved: 'C:\Works\Fire\work\fire\0109.exr'
+FIRE 109 1.81s
+02:02.891  render           | Saved: 'C:\Works\Fire\work\fire\0111.exr'
+FIRE 111 1.96s
+02:05.313  render           | Saved: 'C:\Works\Fire\work\fire\0113.exr'
+FIRE 113 2.31s
+02:07.797  render           | Saved: 'C:\Works\Fire\work\fire\0115.exr'
+FIRE 115 2.36s
+02:09.969  render           | Saved: 'C:\Works\Fire\work\fire\0117.exr'
+FIRE 117 2.07s
+02:12.250  render           | Saved: 'C:\Works\Fire\work\fire\0119.exr'
+FIRE 119 2.18s
+02:14.594  render           | Saved: 'C:\Works\Fire\work\fire\0121.exr'
+FIRE 121 2.23s
+02:16.625  render           | Saved: 'C:\Works\Fire\work\fire\0123.exr'
+FIRE 123 1.93s
+02:18.828  render           | Saved: 'C:\Works\Fire\work\fire\0125.exr'
+FIRE 125 2.11s
+02:21.032  render           | Saved: 'C:\Works\Fire\work\fire\0127.exr'
+FIRE 127 2.08s
+02:23.344  render           | Saved: 'C:\Works\Fire\work\fire\0129.exr'
+FIRE 129 2.16s
+02:25.922  render           | Saved: 'C:\Works\Fire\work\fire\0131.exr'
+FIRE 131 2.46s
+02:28.453  render           | Saved: 'C:\Works\Fire\work\fire\0133.exr'
+FIRE 133 2.39s
+02:30.828  render           | Saved: 'C:\Works\Fire\work\fire\0135.exr'
+FIRE 135 2.26s
+02:33.360  render           | Saved: 'C:\Works\Fire\work\fire\0137.exr'
+FIRE 137 2.40s
+02:35.938  render           | Saved: 'C:\Works\Fire\work\fire\0139.exr'
+FIRE 139 2.44s
+02:38.391  render           | Saved: 'C:\Works\Fire\work\fire\0141.exr'
+FIRE 141 2.32s
+02:41.094  render           | Saved: 'C:\Works\Fire\work\fire\0143.exr'
+FIRE 143 2.57s
+02:43.672  render           | Saved: 'C:\Works\Fire\work\fire\0145.exr'
+FIRE 145 2.41s
+02:46.078  render           | Saved: 'C:\Works\Fire\work\fire\0147.exr'
+FIRE 147 2.25s
+02:48.703  render           | Saved: 'C:\Works\Fire\work\fire\0149.exr'
+FIRE 149 2.49s
+02:51.219  render           | Saved: 'C:\Works\Fire\work\fire\0151.exr'
+FIRE 151 2.35s
+02:53.578  render           | Saved: 'C:\Works\Fire\work\fire\0153.exr'
+FIRE 153 2.21s
+02:56.125  render           | Saved: 'C:\Works\Fire\work\fire\0155.exr'
+FIRE 155 2.41s
+02:58.641  render           | Saved: 'C:\Works\Fire\work\fire\0157.exr'
+FIRE 157 2.38s
+03:01.172  render           | Saved: 'C:\Works\Fire\work\fire\0159.exr'
+FIRE 159 2.36s
+03:03.828  render           | Saved: 'C:\Works\Fire\work\fire\0161.exr'
+FIRE 161 2.49s
+03:06.360  render           | Saved: 'C:\Works\Fire\work\fire\0163.exr'
+FIRE 163 2.37s
+03:08.985  render           | Saved: 'C:\Works\Fire\work\fire\0165.exr'
+FIRE 165 2.50s
+03:11.688  render           | Saved: 'C:\Works\Fire\work\fire\0167.exr'
+FIRE 167 2.54s
+03:14.125  render           | Saved: 'C:\Works\Fire\work\fire\0169.exr'
+FIRE 169 2.30s
+03:16.735  render           | Saved: 'C:\Works\Fire\work\fire\0171.exr'
+FIRE 171 2.48s
+03:19.375  render           | Saved: 'C:\Works\Fire\work\fire\0173.exr'
+FIRE 173 2.49s
+03:22.141  render           | Saved: 'C:\Works\Fire\work\fire\0175.exr'
+FIRE 175 2.63s
+03:24.657  render           | Saved: 'C:\Works\Fire\work\fire\0177.exr'
+FIRE 177 2.38s
+03:26.985  render           | Saved: 'C:\Works\Fire\work\fire\0179.exr'
+FIRE 179 2.23s
+03:29.532  render           | Saved: 'C:\Works\Fire\work\fire\0181.exr'
+FIRE 181 2.44s
+03:31.828  render           | Saved: 'C:\Works\Fire\work\fire\0183.exr'
+FIRE 183 2.18s
+03:34.219  render           | Saved: 'C:\Works\Fire\work\fire\0185.exr'
+FIRE 185 2.25s
+03:36.594  render           | Saved: 'C:\Works\Fire\work\fire\0187.exr'
+FIRE 187 2.25s
+03:38.907  render           | Saved: 'C:\Works\Fire\work\fire\0189.exr'
+FIRE 189 2.18s
+03:41.063  render           | Saved: 'C:\Works\Fire\work\fire\0191.exr'
+FIRE 191 2.04s
+03:43.188  render           | Saved: 'C:\Works\Fire\work\fire\0193.exr'
+FIRE 193 2.02s
+03:44.922  render           | Saved: 'C:\Works\Fire\work\fire\0195.exr'
+FIRE 195 1.64s
+03:46.719  render           | Saved: 'C:\Works\Fire\work\fire\0197.exr'
+FIRE 197 1.70s
+03:48.219  render           | Saved: 'C:\Works\Fire\work\fire\0199.exr'
+FIRE 199 1.40s
+03:49.828  render           | Saved: 'C:\Works\Fire\work\fire\0201.exr'
+FIRE 201 1.52s
+03:51.360  render           | Saved: 'C:\Works\Fire\work\fire\0203.exr'
+FIRE 203 1.43s
+03:53.078  render           | Saved: 'C:\Works\Fire\work\fire\0205.exr'
+FIRE 205 1.64s
+03:54.813  render           | Saved: 'C:\Works\Fire\work\fire\0207.exr'
+FIRE 207 1.64s
+03:56.453  render           | Saved: 'C:\Works\Fire\work\fire\0209.exr'
+FIRE 209 1.56s
+03:58.016  render           | Saved: 'C:\Works\Fire\work\fire\0211.exr'
+FIRE 211 1.48s
+03:59.782  render           | Saved: 'C:\Works\Fire\work\fire\0213.exr'
+FIRE 213 1.68s
+04:01.297  render           | Saved: 'C:\Works\Fire\work\fire\0215.exr'
+FIRE 215 1.42s
+04:02.922  render           | Saved: 'C:\Works\Fire\work\fire\0217.exr'
+FIRE 217 1.54s
+04:04.641  render           | Saved: 'C:\Works\Fire\work\fire\0219.exr'
+FIRE 219 1.63s
+04:06.188  render           | Saved: 'C:\Works\Fire\work\fire\0221.exr'
+FIRE 221 1.47s
+04:07.828  render           | Saved: 'C:\Works\Fire\work\fire\0223.exr'
+FIRE 223 1.56s
+04:09.282  render           | Saved: 'C:\Works\Fire\work\fire\0225.exr'
+FIRE 225 1.38s
+04:11.157  render           | Saved: 'C:\Works\Fire\work\fire\0227.exr'
+FIRE 227 1.78s
+04:12.969  render           | Saved: 'C:\Works\Fire\work\fire\0229.exr'
+FIRE 229 1.72s
+04:14.938  render           | Saved: 'C:\Works\Fire\work\fire\0231.exr'
+FIRE 231 1.86s
+04:17.078  render           | Saved: 'C:\Works\Fire\work\fire\0233.exr'
+FIRE 233 2.03s
+04:19.078  render           | Saved: 'C:\Works\Fire\work\fire\0235.exr'
+FIRE 235 1.89s
+04:21.297  render           | Saved: 'C:\Works\Fire\work\fire\0237.exr'
+FIRE 237 2.10s
+04:23.469  render           | Saved: 'C:\Works\Fire\work\fire\0239.exr'
+FIRE 239 2.05s
+04:25.578  render           | Saved: 'C:\Works\Fire\work\fire\0241.exr'
+FIRE 241 2.00s
+04:27.953  render           | Saved: 'C:\Works\Fire\work\fire\0243.exr'
+FIRE 243 2.28s
+04:30.407  render           | Saved: 'C:\Works\Fire\work\fire\0245.exr'
+FIRE 245 2.34s
+04:32.922  render           | Saved: 'C:\Works\Fire\work\fire\0247.exr'
+FIRE 247 2.40s
+04:35.250  render           | Saved: 'C:\Works\Fire\work\fire\0249.exr'
+FIRE 249 2.22s
+04:37.625  render           | Saved: 'C:\Works\Fire\work\fire\0251.exr'
+FIRE 251 2.26s
+04:39.828  render           | Saved: 'C:\Works\Fire\work\fire\0253.exr'
+FIRE 253 2.11s
+04:41.953  render           | Saved: 'C:\Works\Fire\work\fire\0255.exr'
+FIRE 255 2.02s
+04:44.141  render           | Saved: 'C:\Works\Fire\work\fire\0257.exr'
+FIRE 257 2.07s
+04:46.063  render           | Saved: 'C:\Works\Fire\work\fire\0259.exr'
+FIRE 259 1.82s
+04:48.063  render           | Saved: 'C:\Works\Fire\work\fire\0261.exr'
+FIRE 261 1.90s
+04:50.188  render           | Saved: 'C:\Works\Fire\work\fire\0263.exr'
+FIRE 263 2.02s
+04:52.500  render           | Saved: 'C:\Works\Fire\work\fire\0265.exr'
+FIRE 265 2.19s
+04:54.641  render           | Saved: 'C:\Works\Fire\work\fire\0267.exr'
+FIRE 267 2.04s
+04:56.532  render           | Saved: 'C:\Works\Fire\work\fire\0269.exr'
+FIRE 269 1.79s
+04:58.625  render           | Saved: 'C:\Works\Fire\work\fire\0271.exr'
+FIRE 271 1.98s
+05:00.735  render           | Saved: 'C:\Works\Fire\work\fire\0273.exr'
+FIRE 273 2.01s
+05:03.047  render           | Saved: 'C:\Works\Fire\work\fire\0275.exr'
+FIRE 275 2.19s
+05:05.438  render           | Saved: 'C:\Works\Fire\work\fire\0277.exr'
+FIRE 277 2.28s
+05:07.657  render           | Saved: 'C:\Works\Fire\work\fire\0279.exr'
+FIRE 279 2.09s
+05:09.578  render           | Saved: 'C:\Works\Fire\work\fire\0281.exr'
+FIRE 281 1.83s
+05:11.719  render           | Saved: 'C:\Works\Fire\work\fire\0283.exr'
+FIRE 283 2.03s
+05:13.922  render           | Saved: 'C:\Works\Fire\work\fire\0285.exr'
+FIRE 285 2.09s
+05:15.750  render           | Saved: 'C:\Works\Fire\work\fire\0287.exr'
+FIRE 287 1.74s
+05:17.735  render           | Saved: 'C:\Works\Fire\work\fire\0289.exr'
+FIRE 289 1.90s
+05:19.657  render           | Saved: 'C:\Works\Fire\work\fire\0291.exr'
+FIRE 291 1.84s
+05:21.625  render           | Saved: 'C:\Works\Fire\work\fire\0293.exr'
+FIRE 293 1.85s
+05:23.516  render           | Saved: 'C:\Works\Fire\work\fire\0295.exr'
+FIRE 295 1.80s
+05:25.688  render           | Saved: 'C:\Works\Fire\work\fire\0297.exr'
+FIRE 297 2.08s
+05:27.782  render           | Saved: 'C:\Works\Fire\work\fire\0299.exr'
+FIRE 299 1.98s
+05:29.922  render           | Saved: 'C:\Works\Fire\work\fire\0301.exr'
+FIRE 301 2.04s
+05:32.094  render           | Saved: 'C:\Works\Fire\work\fire\0303.exr'
+FIRE 303 2.07s
+05:34.282  render           | Saved: 'C:\Works\Fire\work\fire\0305.exr'
+FIRE 305 2.08s
+05:36.703  render           | Saved: 'C:\Works\Fire\work\fire\0307.exr'
+FIRE 307 2.28s
+05:38.969  render           | Saved: 'C:\Works\Fire\work\fire\0309.exr'
+FIRE 309 2.15s
+05:41.282  render           | Saved: 'C:\Works\Fire\work\fire\0311.exr'
+FIRE 311 2.19s
+05:43.641  render           | Saved: 'C:\Works\Fire\work\fire\0313.exr'
+FIRE 313 2.20s
+05:46.141  render           | Saved: 'C:\Works\Fire\work\fire\0315.exr'
+FIRE 315 2.35s
+05:48.797  render           | Saved: 'C:\Works\Fire\work\fire\0317.exr'
+FIRE 317 2.49s
+05:51.047  render           | Saved: 'C:\Works\Fire\work\fire\0319.exr'
+FIRE 319 2.14s
+05:53.235  render           | Saved: 'C:\Works\Fire\work\fire\0321.exr'
+FIRE 321 2.08s
+05:55.407  render           | Saved: 'C:\Works\Fire\work\fire\0323.exr'
+FIRE 323 2.04s
+05:57.735  render           | Saved: 'C:\Works\Fire\work\fire\0325.exr'
+FIRE 325 2.19s
+05:59.985  render           | Saved: 'C:\Works\Fire\work\fire\0327.exr'
+FIRE 327 2.13s
+06:02.266  render           | Saved: 'C:\Works\Fire\work\fire\0329.exr'
+FIRE 329 2.14s
+06:04.438  render           | Saved: 'C:\Works\Fire\work\fire\0331.exr'
+FIRE 331 2.05s
+06:06.703  render           | Saved: 'C:\Works\Fire\work\fire\0333.exr'
+FIRE 333 2.14s
+06:08.985  render           | Saved: 'C:\Works\Fire\work\fire\0335.exr'
+FIRE 335 2.17s
+06:11.266  render           | Saved: 'C:\Works\Fire\work\fire\0337.exr'
+FIRE 337 2.14s
+06:13.547  render           | Saved: 'C:\Works\Fire\work\fire\0339.exr'
+FIRE 339 2.17s
+06:15.875  render           | Saved: 'C:\Works\Fire\work\fire\0341.exr'
+FIRE 341 2.22s
+06:18.110  render           | Saved: 'C:\Works\Fire\work\fire\0343.exr'
+FIRE 343 2.14s
+06:20.032  render           | Saved: 'C:\Works\Fire\work\fire\0345.exr'
+FIRE 345 1.83s
+06:22.219  render           | Saved: 'C:\Works\Fire\work\fire\0347.exr'
+FIRE 347 2.09s
+06:24.344  render           | Saved: 'C:\Works\Fire\work\fire\0349.exr'
+FIRE 349 2.04s
+06:26.297  render           | Saved: 'C:\Works\Fire\work\fire\0351.exr'
+FIRE 351 1.86s
+06:28.344  render           | Saved: 'C:\Works\Fire\work\fire\0353.exr'
+FIRE 353 1.96s
+06:30.219  render           | Saved: 'C:\Works\Fire\work\fire\0355.exr'
+FIRE 355 1.78s
+06:32.625  render           | Saved: 'C:\Works\Fire\work\fire\0357.exr'
+FIRE 357 2.26s
+06:35.110  render           | Saved: 'C:\Works\Fire\work\fire\0359.exr'
+FIRE 359 2.37s
+06:37.657  render           | Saved: 'C:\Works\Fire\work\fire\0361.exr'
+FIRE 361 2.43s
+06:39.907  render           | Saved: 'C:\Works\Fire\work\fire\0363.exr'
+FIRE 363 2.14s
+06:42.313  render           | Saved: 'C:\Works\Fire\work\fire\0365.exr'
+FIRE 365 2.29s
+06:44.860  render           | Saved: 'C:\Works\Fire\work\fire\0367.exr'
+FIRE 367 2.44s
+06:47.407  render           | Saved: 'C:\Works\Fire\work\fire\0369.exr'
+FIRE 369 2.41s
+06:50.094  render           | Saved: 'C:\Works\Fire\work\fire\0371.exr'
+FIRE 371 2.54s
+06:52.532  render           | Saved: 'C:\Works\Fire\work\fire\0373.exr'
+FIRE 373 2.31s
+06:55.157  render           | Saved: 'C:\Works\Fire\work\fire\0375.exr'
+FIRE 375 2.52s
+06:57.875  render           | Saved: 'C:\Works\Fire\work\fire\0377.exr'
+FIRE 377 2.58s
+07:00.282  render           | Saved: 'C:\Works\Fire\work\fire\0379.exr'
+FIRE 379 2.29s
+07:03.032  render           | Saved: 'C:\Works\Fire\work\fire\0381.exr'
+FIRE 381 2.62s
+07:05.641  render           | Saved: 'C:\Works\Fire\work\fire\0383.exr'
+FIRE 383 2.47s
+07:08.110  render           | Saved: 'C:\Works\Fire\work\fire\0385.exr'
+FIRE 385 2.34s
+07:10.782  render           | Saved: 'C:\Works\Fire\work\fire\0387.exr'
+FIRE 387 2.53s
+07:13.532  render           | Saved: 'C:\Works\Fire\work\fire\0389.exr'
+FIRE 389 2.60s
+07:16.188  render           | Saved: 'C:\Works\Fire\work\fire\0391.exr'
+FIRE 391 2.54s
+07:18.953  render           | Saved: 'C:\Works\Fire\work\fire\0393.exr'
+FIRE 393 2.61s
+07:21.735  render           | Saved: 'C:\Works\Fire\work\fire\0395.exr'
+FIRE 395 2.64s
+07:24.360  render           | Saved: 'C:\Works\Fire\work\fire\0397.exr'
+FIRE 397 2.49s
+07:27.203  render           | Saved: 'C:\Works\Fire\work\fire\0399.exr'
+FIRE 399 2.70s
+07:30.078  render           | Saved: 'C:\Works\Fire\work\fire\0401.exr'
+FIRE 401 2.76s
+07:32.860  render           | Saved: 'C:\Works\Fire\work\fire\0403.exr'
+FIRE 403 2.65s
+07:35.594  render           | Saved: 'C:\Works\Fire\work\fire\0405.exr'
+FIRE 405 2.61s
+07:38.391  render           | Saved: 'C:\Works\Fire\work\fire\0407.exr'
+FIRE 407 2.67s
+07:41.219  render           | Saved: 'C:\Works\Fire\work\fire\0409.exr'
+FIRE 409 2.70s
+07:43.875  render           | Saved: 'C:\Works\Fire\work\fire\0411.exr'
+FIRE 411 2.51s
+07:46.500  render           | Saved: 'C:\Works\Fire\work\fire\0413.exr'
+FIRE 413 2.48s
+07:49.203  render           | Saved: 'C:\Works\Fire\work\fire\0415.exr'
+FIRE 415 2.54s
+07:51.719  render           | Saved: 'C:\Works\Fire\work\fire\0417.exr'
+FIRE 417 2.38s
+07:54.469  render           | Saved: 'C:\Works\Fire\work\fire\0419.exr'
+FIRE 419 2.62s
+07:57.282  render           | Saved: 'C:\Works\Fire\work\fire\0421.exr'
+FIRE 421 2.68s
+08:00.078  render           | Saved: 'C:\Works\Fire\work\fire\0423.exr'
+FIRE 423 2.67s
+08:02.860  render           | Saved: 'C:\Works\Fire\work\fire\0425.exr'
+FIRE 425 2.63s
+08:05.516  render           | Saved: 'C:\Works\Fire\work\fire\0427.exr'
+FIRE 427 2.51s
+08:08.203  render           | Saved: 'C:\Works\Fire\work\fire\0429.exr'
+FIRE 429 2.52s
+08:10.641  render           | Saved: 'C:\Works\Fire\work\fire\0431.exr'
+FIRE 431 2.29s
+08:13.250  render           | Saved: 'C:\Works\Fire\work\fire\0433.exr'
+FIRE 433 2.49s
+08:15.922  render           | Saved: 'C:\Works\Fire\work\fire\0435.exr'
+FIRE 435 2.54s
+08:18.625  render           | Saved: 'C:\Works\Fire\work\fire\0437.exr'
+FIRE 437 2.58s
+08:21.328  render           | Saved: 'C:\Works\Fire\work\fire\0439.exr'
+FIRE 439 2.57s
+08:24.125  render           | Saved: 'C:\Works\Fire\work\fire\0441.exr'
+FIRE 441 2.66s
+08:26.969  render           | Saved: 'C:\Works\Fire\work\fire\0443.exr'
+FIRE 443 2.73s
+08:29.360  render           | Saved: 'C:\Works\Fire\work\fire\0445.exr'
+FIRE 445 2.27s
+08:31.938  render           | Saved: 'C:\Works\Fire\work\fire\0447.exr'
+FIRE 447 2.46s
+08:34.360  render           | Saved: 'C:\Works\Fire\work\fire\0449.exr'
+FIRE 449 2.31s
+08:36.453  render           | Saved: 'C:\Works\Fire\work\fire\0451.exr'
+FIRE 451 1.97s
+08:38.000  render           | Saved: 'C:\Works\Fire\work\fire\0453.exr'
+FIRE 453 1.45s
+08:39.828  render           | Saved: 'C:\Works\Fire\work\fire\0455.exr'
+FIRE 455 1.74s
+08:41.578  render           | Saved: 'C:\Works\Fire\work\fire\0457.exr'
+FIRE 457 1.64s
+08:43.250  render           | Saved: 'C:\Works\Fire\work\fire\0459.exr'
+FIRE 459 1.57s
+08:45.000  render           | Saved: 'C:\Works\Fire\work\fire\0461.exr'
+FIRE 461 1.65s
+08:46.703  render           | Saved: 'C:\Works\Fire\work\fire\0463.exr'
+FIRE 463 1.61s
+08:48.391  render           | Saved: 'C:\Works\Fire\work\fire\0465.exr'
+FIRE 465 1.58s
+08:50.094  render           | Saved: 'C:\Works\Fire\work\fire\0467.exr'
+FIRE 467 1.61s
+08:51.813  render           | Saved: 'C:\Works\Fire\work\fire\0469.exr'
+FIRE 469 1.63s
+08:53.532  render           | Saved: 'C:\Works\Fire\work\fire\0471.exr'
+FIRE 471 1.63s
+08:55.547  render           | Saved: 'C:\Works\Fire\work\fire\0473.exr'
+FIRE 473 1.89s
+08:57.282  render           | Saved: 'C:\Works\Fire\work\fire\0475.exr'
+FIRE 475 1.63s
+08:58.813  render           | Saved: 'C:\Works\Fire\work\fire\0477.exr'
+FIRE 477 1.46s
+09:00.594  render           | Saved: 'C:\Works\Fire\work\fire\0479.exr'
+FIRE 479 1.69s
+09:02.438  render           | Saved: 'C:\Works\Fire\work\fire\0481.exr'
+FIRE 481 1.72s
+09:04.500  render           | Saved: 'C:\Works\Fire\work\fire\0483.exr'
+FIRE 483 1.97s
+09:06.641  render           | Saved: 'C:\Works\Fire\work\fire\0485.exr'
+FIRE 485 2.00s
+09:09.016  render           | Saved: 'C:\Works\Fire\work\fire\0487.exr'
+FIRE 487 2.25s
+09:11.141  render           | Saved: 'C:\Works\Fire\work\fire\0489.exr'
+FIRE 489 2.01s
+09:13.407  render           | Saved: 'C:\Works\Fire\work\fire\0491.exr'
+FIRE 491 2.14s
+09:16.000  render           | Saved: 'C:\Works\Fire\work\fire\0493.exr'
+FIRE 493 2.46s
+09:18.344  render           | Saved: 'C:\Works\Fire\work\fire\0495.exr'
+FIRE 495 2.24s
+09:20.750  render           | Saved: 'C:\Works\Fire\work\fire\0497.exr'
+FIRE 497 2.29s
+09:23.078  render           | Saved: 'C:\Works\Fire\work\fire\0499.exr'
+FIRE 499 2.21s
+09:25.360  render           | Saved: 'C:\Works\Fire\work\fire\0501.exr'
+FIRE 501 2.17s
+09:27.219  render           | Saved: 'C:\Works\Fire\work\fire\0503.exr'
+FIRE 503 1.75s
+09:29.422  render           | Saved: 'C:\Works\Fire\work\fire\0505.exr'
+FIRE 505 2.09s
+09:31.610  render           | Saved: 'C:\Works\Fire\work\fire\0507.exr'
+FIRE 507 2.09s
+09:34.125  render           | Saved: 'C:\Works\Fire\work\fire\0509.exr'
+FIRE 509 2.39s
+09:36.766  render           | Saved: 'C:\Works\Fire\work\fire\0511.exr'
+FIRE 511 2.52s
+09:39.078  render           | Saved: 'C:\Works\Fire\work\fire\0513.exr'
+FIRE 513 2.20s
+09:41.578  render           | Saved: 'C:\Works\Fire\work\fire\0515.exr'
+FIRE 515 2.38s
+09:43.922  render           | Saved: 'C:\Works\Fire\work\fire\0517.exr'
+FIRE 517 2.23s
+09:46.219  render           | Saved: 'C:\Works\Fire\work\fire\0519.exr'
+FIRE 519 2.20s
+09:48.688  render           | Saved: 'C:\Works\Fire\work\fire\0521.exr'
+FIRE 521 2.35s
+09:51.360  render           | Saved: 'C:\Works\Fire\work\fire\0523.exr'
+FIRE 523 2.53s
+09:53.657  render           | Saved: 'C:\Works\Fire\work\fire\0525.exr'
+FIRE 525 2.19s
+09:56.250  render           | Saved: 'C:\Works\Fire\work\fire\0527.exr'
+FIRE 527 2.47s
+09:58.875  render           | Saved: 'C:\Works\Fire\work\fire\0529.exr'
+FIRE 529 2.48s
+10:01.297  render           | Saved: 'C:\Works\Fire\work\fire\0531.exr'
+FIRE 531 2.28s
+10:03.766  render           | Saved: 'C:\Works\Fire\work\fire\0533.exr'
+FIRE 533 2.34s
+10:06.422  render           | Saved: 'C:\Works\Fire\work\fire\0535.exr'
+FIRE 535 2.54s
+10:09.047  render           | Saved: 'C:\Works\Fire\work\fire\0537.exr'
+FIRE 537 2.47s
+10:11.313  render           | Saved: 'C:\Works\Fire\work\fire\0539.exr'
+FIRE 539 2.13s
+10:13.860  render           | Saved: 'C:\Works\Fire\work\fire\0541.exr'
+FIRE 541 2.42s
+10:16.438  render           | Saved: 'C:\Works\Fire\work\fire\0543.exr'
+FIRE 543 2.43s
+10:18.875  render           | Saved: 'C:\Works\Fire\work\fire\0545.exr'
+FIRE 545 2.32s
+10:21.313  render           | Saved: 'C:\Works\Fire\work\fire\0547.exr'
+FIRE 547 2.29s
+10:23.500  render           | Saved: 'C:\Works\Fire\work\fire\0549.exr'
+FIRE 549 2.08s
+10:25.703  render           | Saved: 'C:\Works\Fire\work\fire\0551.exr'
+FIRE 551 2.08s
+10:27.860  render           | Saved: 'C:\Works\Fire\work\fire\0553.exr'
+FIRE 553 2.04s
+10:30.094  render           | Saved: 'C:\Works\Fire\work\fire\0555.exr'
+FIRE 555 2.10s
+10:32.375  render           | Saved: 'C:\Works\Fire\work\fire\0557.exr'
+FIRE 557 2.13s
+10:34.797  render           | Saved: 'C:\Works\Fire\work\fire\0559.exr'
+FIRE 559 2.30s
+10:37.157  render           | Saved: 'C:\Works\Fire\work\fire\0561.exr'
+FIRE 561 2.22s
+10:39.375  render           | Saved: 'C:\Works\Fire\work\fire\0563.exr'
+FIRE 563 2.10s
+10:41.516  render           | Saved: 'C:\Works\Fire\work\fire\0565.exr'
+FIRE 565 2.00s
+10:43.641  render           | Saved: 'C:\Works\Fire\work\fire\0567.exr'
+FIRE 567 2.02s
+10:45.828  render           | Saved: 'C:\Works\Fire\work\fire\0569.exr'
+FIRE 569 2.07s
+10:48.032  render           | Saved: 'C:\Works\Fire\work\fire\0571.exr'
+FIRE 571 2.08s
+10:50.391  render           | Saved: 'C:\Works\Fire\work\fire\0573.exr'
+FIRE 573 2.22s
+10:52.782  render           | Saved: 'C:\Works\Fire\work\fire\0575.exr'
+FIRE 575 2.26s
+10:55.000  render           | Saved: 'C:\Works\Fire\work\fire\0577.exr'
+FIRE 577 2.09s
+10:57.266  render           | Saved: 'C:\Works\Fire\work\fire\0579.exr'
+FIRE 579 2.14s
+10:59.766  render           | Saved: 'C:\Works\Fire\work\fire\0581.exr'
+FIRE 581 2.35s
+11:02.282  render           | Saved: 'C:\Works\Fire\work\fire\0583.exr'
+FIRE 583 2.37s
+11:04.532  render           | Saved: 'C:\Works\Fire\work\fire\0585.exr'
+FIRE 585 2.12s
+11:06.750  render           | Saved: 'C:\Works\Fire\work\fire\0587.exr'
+FIRE 587 2.08s
+11:09.047  render           | Saved: 'C:\Works\Fire\work\fire\0589.exr'
+FIRE 589 2.17s
+11:11.516  render           | Saved: 'C:\Works\Fire\work\fire\0591.exr'
+FIRE 591 2.33s
+11:14.063  render           | Saved: 'C:\Works\Fire\work\fire\0593.exr'
+FIRE 593 2.40s
+11:16.125  render           | Saved: 'C:\Works\Fire\work\fire\0595.exr'
+FIRE 595 1.91s
+11:17.985  render           | Saved: 'C:\Works\Fire\work\fire\0597.exr'
+FIRE 597 1.71s
+11:19.766  render           | Saved: 'C:\Works\Fire\work\fire\0599.exr'
+FIRE 599 1.64s
+11:21.516  render           | Saved: 'C:\Works\Fire\work\fire\0601.exr'
+FIRE 601 1.63s
+11:23.422  render           | Saved: 'C:\Works\Fire\work\fire\0603.exr'
+FIRE 603 1.76s
+11:25.235  render           | Saved: 'C:\Works\Fire\work\fire\0605.exr'
+FIRE 605 1.72s
+11:26.985  render           | Saved: 'C:\Works\Fire\work\fire\0607.exr'
+FIRE 607 1.63s
+11:28.750  render           | Saved: 'C:\Works\Fire\work\fire\0609.exr'
+FIRE 609 1.65s
+11:30.547  render           | Saved: 'C:\Works\Fire\work\fire\0611.exr'
+FIRE 611 1.67s
+11:32.375  render           | Saved: 'C:\Works\Fire\work\fire\0613.exr'
+FIRE 613 1.69s
+11:34.157  render           | Saved: 'C:\Works\Fire\work\fire\0615.exr'
+FIRE 615 1.64s
+11:36.032  render           | Saved: 'C:\Works\Fire\work\fire\0617.exr'
+FIRE 617 1.75s
+11:37.922  render           | Saved: 'C:\Works\Fire\work\fire\0619.exr'
+FIRE 619 1.77s
+11:39.891  render           | Saved: 'C:\Works\Fire\work\fire\0621.exr'
+FIRE 621 1.84s
+11:41.907  render           | Saved: 'C:\Works\Fire\work\fire\0623.exr'
+FIRE 623 1.87s
+11:43.875  render           | Saved: 'C:\Works\Fire\work\fire\0625.exr'
+FIRE 625 1.85s
+11:45.891  render           | Saved: 'C:\Works\Fire\work\fire\0627.exr'
+FIRE 627 1.90s
+11:47.719  render           | Saved: 'C:\Works\Fire\work\fire\0629.exr'
+FIRE 629 1.70s
+11:49.594  render           | Saved: 'C:\Works\Fire\work\fire\0631.exr'
+FIRE 631 1.77s
+11:51.375  render           | Saved: 'C:\Works\Fire\work\fire\0633.exr'
+FIRE 633 1.69s
+11:53.282  render           | Saved: 'C:\Works\Fire\work\fire\0635.exr'
+FIRE 635 1.79s
+11:55.328  render           | Saved: 'C:\Works\Fire\work\fire\0637.exr'
+FIRE 637 1.93s
+11:57.203  render           | Saved: 'C:\Works\Fire\work\fire\0639.exr'
+FIRE 639 1.76s
+11:59.063  render           | Saved: 'C:\Works\Fire\work\fire\0641.exr'
+FIRE 641 1.74s
+12:00.875  render           | Saved: 'C:\Works\Fire\work\fire\0643.exr'
+FIRE 643 1.68s
+12:02.657  render           | Saved: 'C:\Works\Fire\work\fire\0645.exr'
+FIRE 645 1.68s
+12:04.422  render           | Saved: 'C:\Works\Fire\work\fire\0647.exr'
+FIRE 647 1.65s
+12:06.110  render           | Saved: 'C:\Works\Fire\work\fire\0649.exr'
+FIRE 649 1.56s
+12:07.844  render           | Saved: 'C:\Works\Fire\work\fire\0651.exr'
+FIRE 651 1.62s
+12:09.594  render           | Saved: 'C:\Works\Fire\work\fire\0653.exr'
+FIRE 653 1.63s
+12:11.391  render           | Saved: 'C:\Works\Fire\work\fire\0655.exr'
+FIRE 655 1.69s
+12:13.188  render           | Saved: 'C:\Works\Fire\work\fire\0657.exr'
+FIRE 657 1.67s
+12:14.953  render           | Saved: 'C:\Works\Fire\work\fire\0659.exr'
+FIRE 659 1.66s
+12:16.813  render           | Saved: 'C:\Works\Fire\work\fire\0661.exr'
+FIRE 661 1.76s
+12:18.641  render           | Saved: 'C:\Works\Fire\work\fire\0663.exr'
+FIRE 663 1.69s
+12:20.438  render           | Saved: 'C:\Works\Fire\work\fire\0665.exr'
+FIRE 665 1.69s
+12:22.203  render           | Saved: 'C:\Works\Fire\work\fire\0667.exr'
+FIRE 667 1.66s
+12:24.125  render           | Saved: 'C:\Works\Fire\work\fire\0669.exr'
+FIRE 669 1.82s
+12:26.078  render           | Saved: 'C:\Works\Fire\work\fire\0671.exr'
+FIRE 671 1.81s
+12:27.953  render           | Saved: 'C:\Works\Fire\work\fire\0673.exr'
+FIRE 673 1.77s
+12:29.719  render           | Saved: 'C:\Works\Fire\work\fire\0675.exr'
+FIRE 675 1.66s
+12:31.344  render           | Saved: 'C:\Works\Fire\work\fire\0677.exr'
+FIRE 677 1.53s
+12:33.032  render           | Saved: 'C:\Works\Fire\work\fire\0679.exr'
+FIRE 679 1.58s
+12:34.875  render           | Saved: 'C:\Works\Fire\work\fire\0681.exr'
+FIRE 681 1.73s
+12:36.672  render           | Saved: 'C:\Works\Fire\work\fire\0683.exr'
+FIRE 683 1.70s
+12:38.407  render           | Saved: 'C:\Works\Fire\work\fire\0685.exr'
+FIRE 685 1.62s
+12:40.172  render           | Saved: 'C:\Works\Fire\work\fire\0687.exr'
+FIRE 687 1.64s
+12:41.860  render           | Saved: 'C:\Works\Fire\work\fire\0689.exr'
+FIRE 689 1.58s
+12:43.500  render           | Saved: 'C:\Works\Fire\work\fire\0691.exr'
+FIRE 691 1.54s
+12:45.250  render           | Saved: 'C:\Works\Fire\work\fire\0693.exr'
+FIRE 693 1.65s
+12:47.063  render           | Saved: 'C:\Works\Fire\work\fire\0695.exr'
+FIRE 695 1.69s
+12:48.953  render           | Saved: 'C:\Works\Fire\work\fire\0697.exr'
+FIRE 697 1.77s
+12:50.766  render           | Saved: 'C:\Works\Fire\work\fire\0699.exr'
+FIRE 699 1.70s
+12:52.500  render           | Saved: 'C:\Works\Fire\work\fire\0701.exr'
+FIRE 701 1.63s
+12:54.203  render           | Saved: 'C:\Works\Fire\work\fire\0703.exr'
+FIRE 703 1.60s
+12:56.110  render           | Saved: 'C:\Works\Fire\work\fire\0705.exr'
+FIRE 705 1.79s
+12:57.797  render           | Saved: 'C:\Works\Fire\work\fire\0707.exr'
+FIRE 707 1.58s
+12:59.407  render           | Saved: 'C:\Works\Fire\work\fire\0709.exr'
+FIRE 709 1.52s
+13:01.157  render           | Saved: 'C:\Works\Fire\work\fire\0711.exr'
+FIRE 711 1.64s
+13:02.891  render           | Saved: 'C:\Works\Fire\work\fire\0713.exr'
+FIRE 713 1.64s
+13:04.594  render           | Saved: 'C:\Works\Fire\work\fire\0715.exr'
+FIRE 715 1.61s
+13:06.328  render           | Saved: 'C:\Works\Fire\work\fire\0717.exr'
+FIRE 717 1.64s
+13:07.938  render           | Saved: 'C:\Works\Fire\work\fire\0719.exr'
+FIRE 719 1.51s
+13:09.328  render           | Saved: 'C:\Works\Fire\work\fire\0721.exr'
+FIRE 721 1.30s
+13:10.844  render           | Saved: 'C:\Works\Fire\work\fire\0723.exr'
+FIRE 723 1.42s
+13:12.360  render           | Saved: 'C:\Works\Fire\work\fire\0725.exr'
+FIRE 725 1.42s
+13:14.063  render           | Saved: 'C:\Works\Fire\work\fire\0727.exr'
+FIRE 727 1.61s
+13:16.000  render           | Saved: 'C:\Works\Fire\work\fire\0729.exr'
+FIRE 729 1.83s
+13:17.547  render           | Saved: 'C:\Works\Fire\work\fire\0731.exr'
+FIRE 731 1.46s
+13:19.297  render           | Saved: 'C:\Works\Fire\work\fire\0733.exr'
+FIRE 733 1.64s
+13:21.110  render           | Saved: 'C:\Works\Fire\work\fire\0735.exr'
+FIRE 735 1.72s
+13:23.032  render           | Saved: 'C:\Works\Fire\work\fire\0737.exr'
+FIRE 737 1.80s
+13:25.000  render           | Saved: 'C:\Works\Fire\work\fire\0739.exr'
+FIRE 739 1.86s
+13:26.875  render           | Saved: 'C:\Works\Fire\work\fire\0741.exr'
+FIRE 741 1.77s
+13:28.703  render           | Saved: 'C:\Works\Fire\work\fire\0743.exr'
+FIRE 743 1.74s
+13:30.485  render           | Saved: 'C:\Works\Fire\work\fire\0745.exr'
+FIRE 745 1.69s
+13:31.985  render           | Saved: 'C:\Works\Fire\work\fire\0747.exr'
+FIRE 747 1.42s
+13:33.500  render           | Saved: 'C:\Works\Fire\work\fire\0749.exr'
+FIRE 749 1.43s
+13:34.953  render           | Saved: 'C:\Works\Fire\work\fire\0751.exr'
+FIRE 751 1.37s
+13:36.500  render           | Saved: 'C:\Works\Fire\work\fire\0753.exr'
+FIRE 753 1.46s
+13:37.891  render           | Saved: 'C:\Works\Fire\work\fire\0755.exr'
+FIRE 755 1.31s
+13:39.344  render           | Saved: 'C:\Works\Fire\work\fire\0757.exr'
+FIRE 757 1.38s
+13:40.719  render           | Saved: 'C:\Works\Fire\work\fire\0759.exr'
+FIRE 759 1.30s
+13:42.125  render           | Saved: 'C:\Works\Fire\work\fire\0761.exr'
+FIRE 761 1.34s
+13:43.594  render           | Saved: 'C:\Works\Fire\work\fire\0763.exr'
+FIRE 763 1.38s
+13:45.078  render           | Saved: 'C:\Works\Fire\work\fire\0765.exr'
+FIRE 765 1.40s
+13:46.438  render           | Saved: 'C:\Works\Fire\work\fire\0767.exr'
+FIRE 767 1.28s
+13:47.860  render           | Saved: 'C:\Works\Fire\work\fire\0769.exr'
+FIRE 769 1.35s
+13:49.375  render           | Saved: 'C:\Works\Fire\work\fire\0771.exr'
+FIRE 771 1.42s
+13:50.828  render           | Saved: 'C:\Works\Fire\work\fire\0773.exr'
+FIRE 773 1.38s
+13:52.344  render           | Saved: 'C:\Works\Fire\work\fire\0775.exr'
+FIRE 775 1.43s
+13:53.969  render           | Saved: 'C:\Works\Fire\work\fire\0777.exr'
+FIRE 777 1.53s
+13:55.719  render           | Saved: 'C:\Works\Fire\work\fire\0779.exr'
+FIRE 779 1.64s
+13:57.578  render           | Saved: 'C:\Works\Fire\work\fire\0781.exr'
+FIRE 781 1.76s
+13:59.391  render           | Saved: 'C:\Works\Fire\work\fire\0783.exr'
+FIRE 783 1.70s
+14:01.110  render           | Saved: 'C:\Works\Fire\work\fire\0785.exr'
+FIRE 785 1.59s
+14:02.891  render           | Saved: 'C:\Works\Fire\work\fire\0787.exr'
+FIRE 787 1.67s
+14:04.610  render           | Saved: 'C:\Works\Fire\work\fire\0789.exr'
+FIRE 789 1.62s
+14:06.297  render           | Saved: 'C:\Works\Fire\work\fire\0791.exr'
+FIRE 791 1.59s
+14:07.828  render           | Saved: 'C:\Works\Fire\work\fire\0793.exr'
+FIRE 793 1.43s
+14:09.516  render           | Saved: 'C:\Works\Fire\work\fire\0795.exr'
+FIRE 795 1.59s
+14:11.235  render           | Saved: 'C:\Works\Fire\work\fire\0797.exr'
+FIRE 797 1.61s
+14:13.016  render           | Saved: 'C:\Works\Fire\work\fire\0799.exr'
+FIRE 799 1.67s
+14:14.860  render           | Saved: 'C:\Works\Fire\work\fire\0801.exr'
+FIRE 801 1.70s
+14:16.813  render           | Saved: 'C:\Works\Fire\work\fire\0803.exr'
+FIRE 803 1.84s
+14:18.547  render           | Saved: 'C:\Works\Fire\work\fire\0805.exr'
+FIRE 805 1.64s
+14:20.453  render           | Saved: 'C:\Works\Fire\work\fire\0807.exr'
+FIRE 807 1.81s
+14:21.938  render           | Saved: 'C:\Works\Fire\work\fire\0809.exr'
+FIRE 809 1.39s
+14:23.563  render           | Saved: 'C:\Works\Fire\work\fire\0811.exr'
+FIRE 811 1.54s
+14:25.188  render           | Saved: 'C:\Works\Fire\work\fire\0813.exr'
+FIRE 813 1.51s
+14:26.782  render           | Saved: 'C:\Works\Fire\work\fire\0815.exr'
+FIRE 815 1.50s
+14:28.422  render           | Saved: 'C:\Works\Fire\work\fire\0817.exr'
+FIRE 817 1.55s
+14:29.860  render           | Saved: 'C:\Works\Fire\work\fire\0819.exr'
+FIRE 819 1.35s
+14:31.360  render           | Saved: 'C:\Works\Fire\work\fire\0821.exr'
+FIRE 821 1.41s
+14:32.844  render           | Saved: 'C:\Works\Fire\work\fire\0823.exr'
+FIRE 823 1.39s
+14:34.344  render           | Saved: 'C:\Works\Fire\work\fire\0825.exr'
+FIRE 825 1.43s
+14:35.922  render           | Saved: 'C:\Works\Fire\work\fire\0827.exr'
+FIRE 827 1.47s
+14:37.344  render           | Saved: 'C:\Works\Fire\work\fire\0829.exr'
+FIRE 829 1.35s
+14:38.828  render           | Saved: 'C:\Works\Fire\work\fire\0831.exr'
+FIRE 831 1.41s
+14:40.344  render           | Saved: 'C:\Works\Fire\work\fire\0833.exr'
+FIRE 833 1.41s
+14:42.032  render           | Saved: 'C:\Works\Fire\work\fire\0835.exr'
+FIRE 835 1.59s
+14:43.782  render           | Saved: 'C:\Works\Fire\work\fire\0837.exr'
+FIRE 837 1.65s
+14:45.360  render           | Saved: 'C:\Works\Fire\work\fire\0839.exr'
+FIRE 839 1.49s
+14:46.969  render           | Saved: 'C:\Works\Fire\work\fire\0841.exr'
+FIRE 841 1.52s
+14:48.485  render           | Saved: 'C:\Works\Fire\work\fire\0843.exr'
+FIRE 843 1.41s
+14:49.875  render           | Saved: 'C:\Works\Fire\work\fire\0845.exr'
+FIRE 845 1.32s
+14:51.422  render           | Saved: 'C:\Works\Fire\work\fire\0847.exr'
+FIRE 847 1.45s
+14:53.235  render           | Saved: 'C:\Works\Fire\work\fire\0849.exr'
+FIRE 849 1.71s
+14:55.125  render           | Saved: 'C:\Works\Fire\work\fire\0851.exr'
+FIRE 851 1.78s
+14:56.891  render           | Saved: 'C:\Works\Fire\work\fire\0853.exr'
+FIRE 853 1.66s
+14:58.657  render           | Saved: 'C:\Works\Fire\work\fire\0855.exr'
+FIRE 855 1.67s
+15:00.532  render           | Saved: 'C:\Works\Fire\work\fire\0857.exr'
+FIRE 857 1.76s
+15:02.266  render           | Saved: 'C:\Works\Fire\work\fire\0859.exr'
+FIRE 859 1.65s
+15:04.219  render           | Saved: 'C:\Works\Fire\work\fire\0861.exr'
+FIRE 861 1.84s
+15:06.047  render           | Saved: 'C:\Works\Fire\work\fire\0863.exr'
+FIRE 863 1.73s
+15:07.969  render           | Saved: 'C:\Works\Fire\work\fire\0865.exr'
+FIRE 865 1.80s
+15:09.953  render           | Saved: 'C:\Works\Fire\work\fire\0867.exr'
+FIRE 867 1.88s
+15:11.828  render           | Saved: 'C:\Works\Fire\work\fire\0869.exr'
+FIRE 869 1.76s
+15:13.813  render           | Saved: 'C:\Works\Fire\work\fire\0871.exr'
+FIRE 871 1.86s
+15:15.813  render           | Saved: 'C:\Works\Fire\work\fire\0873.exr'
+FIRE 873 1.88s
+15:17.860  render           | Saved: 'C:\Works\Fire\work\fire\0875.exr'
+FIRE 875 1.92s
+15:19.844  render           | Saved: 'C:\Works\Fire\work\fire\0877.exr'
+FIRE 877 1.87s
+15:21.797  render           | Saved: 'C:\Works\Fire\work\fire\0879.exr'
+FIRE 879 1.84s
+15:23.703  render           | Saved: 'C:\Works\Fire\work\fire\0881.exr'
+FIRE 881 1.80s
+15:25.578  render           | Saved: 'C:\Works\Fire\work\fire\0883.exr'
+FIRE 883 1.76s
+15:27.219  render           | Saved: 'C:\Works\Fire\work\fire\0885.exr'
+FIRE 885 1.54s
+15:28.875  render           | Saved: 'C:\Works\Fire\work\fire\0887.exr'
+FIRE 887 1.55s
+15:30.500  render           | Saved: 'C:\Works\Fire\work\fire\0889.exr'
+FIRE 889 1.53s
+15:32.016  render           | Saved: 'C:\Works\Fire\work\fire\0891.exr'
+FIRE 891 1.42s
+15:33.485  render           | Saved: 'C:\Works\Fire\work\fire\0893.exr'
+FIRE 893 1.39s
+15:34.953  render           | Saved: 'C:\Works\Fire\work\fire\0895.exr'
+FIRE 895 1.38s
+15:36.422  render           | Saved: 'C:\Works\Fire\work\fire\0897.exr'
+FIRE 897 1.38s
+15:37.532  render           | Saved: 'C:\Works\Fire\work\fire\0899.exr'
+FIRE 899 1.03s
+BlenderMCP addon unregistered
+nanobind: leaked 2 instances!
+ - leaked instance 000002AAD13C7AA0 of type "openvdb.Transform"
+ - leaked instance 000002AAD13C6AD0 of type "openvdb.Transform"
+nanobind: leaked 2 keep_alive records!
+nanobind: leaked 2 types!
+ - leaked type "openvdb.Transform"
+ - leaked type "Axis"
+nanobind: leaked 23 functions!
+ - leaked function "__ne__"
+ - leaked function "postRotate"
+ - leaked function "postScale"
+ - leaked function ""
+ - leaked function "postShear"
+ - leaked function "worldToIndex"
+ - leaked function "voxelVolume"
+ - leaked function ""
+ - leaked function "__getstate__"
+ - leaked function "preScale"
+ - leaked function "voxelSize"
+ - ... skipped remainder
+nanobind: this is likely caused by a reference counting issue in the binding code.
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

@@ -1,0 +1,6 @@
+# torch: pick the CUDA build for your GPU at https://pytorch.org
+torch
+numpy
+scipy
+pillow
+requests

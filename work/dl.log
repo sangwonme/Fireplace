@@ -1,0 +1,29 @@
+4s rustic_stone_wall {'success': True, 'message': 'Texture rustic_stone_wall imported as material', 'material': 'rustic_stone_wall'}
+7s castle_brick_07 {'success': True, 'message': 'Texture castle_brick_07 imported as material', 'material': 'castle_brick_07'}
+11s wood_table_worn {'success': True, 'message': 'Texture wood_table_worn imported as material', 'material': 'wood_table_worn'}
+14s dark_wooden_planks {'success': True, 'message': 'Texture dark_wooden_planks imported as material', 'material': 'dark_wooden_planks'}
+18s stone_tiles_02 {'success': True, 'message': 'Texture stone_tiles_02 imported as material', 'material': 'stone_tiles_02'}
+22s painted_plaster_wall {'success': True, 'message': 'Texture painted_plaster_wall imported as material', 'material': 'painted_plaster_wall'}
+25s pine_bark {'success': True, 'message': 'Texture pine_bark imported as material', 'material': 'pine_bark'}
+29s bark_brown_01 {'success': True, 'message': 'Texture bark_brown_01 imported as material', 'material': 'bark_brown_01'}
+34s quatrefoil_jacquard_fabric {'success': True, 'message': 'Texture quatrefoil_jacquard_fabric imported as material', 'material': 'quatrefoil_jacquard_fabric'}
+39s poly_wool_herringbone {'success': True, 'message': 'Texture poly_wool_herringbone imported as material', 'material': 'poly_wool_herringbone'}
+42s ArmChair_01 {'success': True, 'message': 'Model ArmChair_01 imported successfully.', 'imported_objects': ['ArmChair_01']}
+46s round_wooden_table_01 {'success': True, 'message': 'Model round_wooden_table_01 imported successfully.', 'imported_objects': ['round_wooden_table_01', 'round_wooden_table_01_bolts']}
+50s vintage_oil_lamp {'success': True, 'message': 'Model vintage_oil_lamp imported successfully.', 'imported_objects': ['vintage_oil_lamp', 'vintage_oil_lamp_flame', 'vintage_oil_lamp_glass']}
+62s brass_candleholders {'success': True, 'message': 'Model brass_candleholders imported successfully.', 'imported_objects': ['brass_candleholder_01', 'brass_candleholder_02', 'brass_candleholder_03']}
+66s mantel_clock_01 {'success': True, 'message': 'Model mantel_clock_01 imported successfully.', 'imported_objects': ['mantel_clock_01', 'mantel_clock_01_glass', 'rig_mantel_clock_01', 'wdg_arrow_simple', 'wdg_auto_free', 'wdg_auto_free_button', 'wdg_root']}
+70s wicker_basket_01 {'success': True, 'message': 'Model wicker_basket_01 imported successfully.', 'imported_objects': ['wicker_basket_01']}
+74s book_encyclopedia_set_01 {'success': True, 'message': 'Model book_encyclopedia_set_01 imported successfully.', 'imported_objects': ['book_encyclopedia_set_01_book01', 'book_encyclopedia_set_01_book02', 'book_encyclopedia_set_01_book03', 'book_encyclopedia_set_01_book04', 'book_encyclo
+104s decorative_book_set_01 {'success': True, 'message': 'Model decorative_book_set_01 imported successfully.', 'imported_objects': ['book_hardcover_01_cover02', 'book_hardcover_01_cover06', 'book_hardcover_01_cover07', 'book_hardcover_01_cover08', 'book_hardcover_01_cover13', 'book_hard
+108s fancy_picture_frame_01 {'success': True, 'message': 'Model fancy_picture_frame_01 imported successfully.', 'imported_objects': ['fancy_picture_frame_01', 'fancy_picture_frame_01_canvas']}
+113s fancy_picture_frame_02 {'success': True, 'message': 'Model fancy_picture_frame_02 imported successfully.', 'imported_objects': ['fancy_picture_frame_02', 'fancy_picture_frame_02_canvas']}
+116s tea_set_01 {'success': True, 'message': 'Model tea_set_01 imported successfully.', 'imported_objects': ['tea_set_01_cup_small_01', 'tea_set_01_cup_small_02', 'tea_set_01_plate_large_circular_03', 'tea_set_01_plate_large_square_01', 'tea_set_01_saucer_circular_03', 'tea_s
+131s fir_sapling_medium {'success': True, 'message': 'Model fir_sapling_medium imported successfully.', 'imported_objects': ['fir_sapling_medium_a_LOD0', 'fir_sapling_medium_b_LOD0', 'fir_sapling_medium_c_LOD0']}
+135s Ottoman_01 {'success': True, 'message': 'Model Ottoman_01 imported successfully.', 'imported_objects': ['Ottoman_01']}
+140s brass_vase_03 {'success': True, 'message': 'Model brass_vase_03 imported successfully.', 'imported_objects': ['brass_vase_03']}
+147s Lantern_01 {'success': True, 'message': 'Model Lantern_01 imported successfully.', 'imported_objects': ['Lantern_01', 'Lantern_01_glass']}
+151s dry_branches_medium_01 {'success': True, 'message': 'Model dry_branches_medium_01 imported successfully.', 'imported_objects': ['dry_branches_medium_01_a', 'dry_branches_medium_01_b', 'dry_branches_medium_01_c']}
+157s horse_statue_01 {'success': True, 'message': 'Model horse_statue_01 imported successfully.', 'imported_objects': ['horse_statue_01']}
+161s wooden_bookshelf_worn {'success': True, 'message': 'Model wooden_bookshelf_worn imported successfully.', 'imported_objects': ['wooden_bookshelf_worn']}
+{'status': 'success', 'result': {'executed': True, 'result': 'Info: No new files have been packed\nInfo: Saved as "assets.blend"\nsaved\n'}}

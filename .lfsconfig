@@ -1,0 +1,3 @@
+# Keep `git clone` light: production files are only downloaded when asked for (see README).
+[lfs]
+	fetchexclude = work/**

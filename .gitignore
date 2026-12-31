@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.blend1
+# Fire simulation cache: 5+ GB, rebuilt in ~4 minutes by scripts/run_sim.sh
+work/sim/*.npz
