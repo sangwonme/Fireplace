@@ -35,12 +35,27 @@ Browsers like to be asked before making noise, so click or press any key once to
 ## Build your own fire
 
 Everything is here: the Blender scene, the fire simulator, the rendered layers, the sound recordings, and even the ugly early drafts.
-The big files (about 2.5 GB) stay in Git LFS until you ask for them:
+The big files (about 2.7 GB) stay in Git LFS until you ask for them:
 
 ```bash
 git lfs pull --include="work/**" --exclude=""
 pip install -r requirements.txt
 ```
+
+### Just want the Blender files?
+
+Grab only the scene and the original assets (about 1.5 GB):
+
+```bash
+git clone https://github.com/sangwonme/Fireplace.git
+cd Fireplace
+git lfs pull --include="work/*.blend" --exclude=""
+```
+
+Then open `work/scene.blend` in Blender 5.2. Textures are packed inside, so nothing will turn pink.
+Don't skip the `git lfs pull` line: without it, `scene.blend` is just a tiny note saying where the real one lives.
+
+### What you need to render
 
 **You need:** an NVIDIA RTX GPU (made on 12 GB of VRAM), Blender 5.2, Python 3, ffmpeg, and Bash (Git Bash is fine on Windows).
 Then tell the scripts where Blender lives:
